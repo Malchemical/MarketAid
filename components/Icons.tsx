@@ -15,8 +15,8 @@ export const ArrowRight = () => (
 export const LogoMark = () => (
   <svg className="logo-mark" viewBox="0 0 32 32" aria-hidden="true">
     <rect width="32" height="32" rx="8" fill="currentColor" />
-    <path d="M9 24V8h4v16zM15 24l4-16h4l-4 16z" fill="var(--paper)" />
-    <circle cx="24" cy="23" r="2.4" fill="var(--signal)" />
+    <path d="M7 24V8h4l5 8 5-8h4v16h-4v-9l-5 8-5-8v9z" fill="var(--paper)" />
+    <circle cx="26.5" cy="7.5" r="2.6" fill="var(--signal)" />
   </svg>
 );
 

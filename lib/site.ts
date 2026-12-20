@@ -1,8 +1,10 @@
 // Everything a visitor reads lives here. Change the brand, prices and copy in this one file.
 
 export const brand = {
-  name: "Ironvale Creative",
-  short: "Ironvale",
+  name: "MarketAid",
+  short: "MarketAid",
+  // The wordmark: lead in bold, accent in the italic serif.
+  wordmark: { lead: "Market", accent: "Aid" },
   tagline: "Full-service marketing for businesses that build things.",
   // Placeholders: set your real inbox, phone and city before launch.
   email: "hello@example.com",

@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   openGraph: { title: brand.name, description, type: "website", locale: "en_US", images: ["/work/blackrose-desktop.png"] },
 };
 
-export const viewport: Viewport = { themeColor: "#f1eee7" };
+export const viewport: Viewport = { themeColor: "#ffffff" };
 
 const jsonLd = {
   "@context": "https://schema.org",

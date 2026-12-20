@@ -13,7 +13,7 @@ export const Hero = () => (
         <text>
           <textPath href="#badge-circle">{BADGE_TEXT + BADGE_TEXT}</textPath>
         </text>
-        <circle cx="60" cy="60" r="20" fill="#ff4d1a" />
+        <circle cx="60" cy="60" r="20" fill="#2257ff" />
         <path d="M52 68 68 52M56 52h12v12" stroke="#fff" strokeWidth="2.4" fill="none" />
       </svg>
       <div className="wrap">

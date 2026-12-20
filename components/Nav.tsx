@@ -8,7 +8,8 @@ export const Logo = () => (
   <>
     <LogoMark />
     <span>
-      {brand.short} <em>Creative</em>
+      {brand.wordmark.lead}
+      <em>{brand.wordmark.accent}</em>
     </span>
   </>
 );

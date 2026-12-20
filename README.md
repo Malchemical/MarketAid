@@ -1,8 +1,8 @@
-# Ironvale Creative — agency website & sales kit
+# MarketAid — agency website & sales kit
 
 A full-service marketing agency site (Next.js 16, App Router, TypeScript) plus the sales kit you use to sell it.
 
-> **"Ironvale Creative" is a placeholder name.** Change it, the prices and the contact details in `lib/site.ts`.
+> Set the contact email, the prices and the other details in `lib/site.ts` before you use the site.
 
 ## Before you launch
 

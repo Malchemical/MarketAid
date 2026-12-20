@@ -37,7 +37,7 @@ Good targets: established local businesses (contractors, home services, real est
 >
 > Most of your customers are probably searching on their phones, so that one fix could be worth a few extra calls a week.
 >
-> I run Ironvale Creative, a small marketing team in [city]. I'd be glad to put together a free 10-minute video walkthrough of your site and Google listing, with the 3 fixes I'd make first. No pitch unless you ask for one.
+> I run MarketAid, a small marketing team in [city]. I'd be glad to put together a free 10-minute video walkthrough of your site and Google listing, with the 3 fixes I'd make first. No pitch unless you ask for one.
 >
 > Want me to send it over?
 >
@@ -56,7 +56,7 @@ Good targets: established local businesses (contractors, home services, real est
 >
 > Worth a look?
 >
-> [Your name], Ironvale Creative
+> [Your name], MarketAid
 > [Phone]
 
 ### Version C: running ads already
@@ -71,7 +71,7 @@ Good targets: established local businesses (contractors, home services, real est
 >
 > Interested?
 >
-> [Your name], Ironvale Creative
+> [Your name], MarketAid
 
 ---
 
@@ -101,7 +101,7 @@ Keep it under 60 words and don't paste a link in the first message.
 
 **Opener (under 20 seconds)**
 
-> "Hi, is this [name]? This is [your name] with Ironvale Creative here in [city]. I'll be quick: I was looking at your Google listing and noticed [specific thing]. I put together free audits for local businesses, a short video showing what's costing you calls. Would it be useful if I sent you one?"
+> "Hi, is this [name]? This is [your name] with MarketAid here in [city]. I'll be quick: I was looking at your Google listing and noticed [specific thing]. I put together free audits for local businesses, a short video showing what's costing you calls. Would it be useful if I sent you one?"
 
 **If yes:** "Great. What's the best email? And is [business website] the right site?" Then book a 15-minute call to go through it: "Would [day] at [time] work to walk through it together?"
 
